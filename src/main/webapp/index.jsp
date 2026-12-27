@@ -71,7 +71,7 @@
         A clean and simple Java-based web application deployed on
         <strong>Apache Tomcat</strong> and built using
         <strong>JENKINS Master,and slave architecture,and WEBHOOKS(new concept) and Jenkins (another new concept), trying everything one last time and deploying war to 
-          Jfrog but I am yet to learn JFROG</strong 
+          Jfrog , I learnt JFROG and trying auto deploy now using jenkins after deploying the war file on JFROG</strong 
          >.
       </p>
 
