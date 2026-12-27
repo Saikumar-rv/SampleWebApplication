@@ -70,10 +70,9 @@
       <p>
         A clean and simple Java-based web application deployed on
         <strong>Apache Tomcat</strong> and built using
-        <strong
-          >JENKINS Master and slave architecture and deploying war to 
+        <strong>JENKINS Master,and slave architecture,and WEBHOOKS(new concept) and deploying war to 
           Jfrog</strong 
-          >.
+         >.
       </p>
 
       <div class="info">
